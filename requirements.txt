@@ -1,0 +1,15 @@
+# --- Core UI and Camera ---
+PyQt5==5.15.9
+PyQt5-sip==12.11.0
+opencv-python==4.9.0.80
+
+# --- Hand Tracking and Math ---
+mediapipe==0.10.14
+numpy==1.26.4
+
+# --- Optional Web Streaming ---
+Flask==3.0.3
+
+# --- Utils and Support ---
+setuptools>=65.5.0
+wheel>=0.41.2
